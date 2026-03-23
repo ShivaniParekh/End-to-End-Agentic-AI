@@ -1,0 +1,8 @@
+langchain
+langgraph
+langchain_groq
+langchain_community
+langchain-openai
+langchain_core
+faiss-cpu
+streamlit
